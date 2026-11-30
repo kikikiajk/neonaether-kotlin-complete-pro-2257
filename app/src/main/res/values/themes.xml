@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.NeonAether" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:statusBarColor">#050714</item>
+        <item name="android:navigationBarColor">#050714</item>
+    </style>
+</resources>
